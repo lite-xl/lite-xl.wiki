@@ -9,6 +9,10 @@ Release Mac OS X binaries. Need support from a Mac OS X contributor.
 
 Fix the determination of font's height and remove the hack currently used to adjust the font's height.
 
+Add documentation about how to use the editor.
+
+Add more color themes and languages support in the editor package.
+
 ## New features
 
 1. let the user change de project directory and remember the previous project on launch
