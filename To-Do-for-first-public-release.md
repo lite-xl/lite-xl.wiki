@@ -7,6 +7,8 @@ Add build instructions.
 
 Release Mac OS X binaries. Need support from a Mac OS X contributor.
 
+Fix the determination of font's height and remove the hack currently used to adjust the font's height.
+
 ## New features
 
 1. let the user change de project directory and remember the previous project on launch
