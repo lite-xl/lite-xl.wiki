@@ -5,6 +5,8 @@ Update the README.md with information and updated screenshots.
 
 Add build instructions.
 
+Release Mac OS X binaries. Need support from a Mac OS X contributor.
+
 ## New features
 
 1. let the user change de project directory and remember the previous project on launch
