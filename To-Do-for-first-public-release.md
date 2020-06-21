@@ -1,0 +1,10 @@
+Rename Lite to "Lite XL" with the name of the executable to "lite-xl".
+Rename the github repository.
+Merge all changes in master branch.
+Update the README.md with information and updated screenshots.
+
+## New features
+
+1. let the user change de project directory and remember the previous project on launch
+2. when auto-complete is active "enter" should select the entry, as with the "tab" key
+3. when using ctrl-p put the recently used documents on the top of the list
