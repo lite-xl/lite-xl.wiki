@@ -3,6 +3,8 @@ Rename the github repository.
 Merge all changes in master branch.
 Update the README.md with information and updated screenshots.
 
+Add build instructions.
+
 ## New features
 
 1. let the user change de project directory and remember the previous project on launch
