@@ -1,5 +1,3 @@
-# Building Lite XL with MinGW-w64 on Archlinux
-
 > This method is also tested on WSL2 with [ArchWSL](https://github.com/yuk7/ArchWSL).
 
 ## Install cross-compiler
