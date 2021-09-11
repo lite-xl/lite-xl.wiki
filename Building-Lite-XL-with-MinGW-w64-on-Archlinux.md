@@ -19,8 +19,7 @@ meson-cross-file-generator --arch x86_64-w64-mingw32 --output-file x86_64-win.in
 ```
 
 ## Editing cross file to pick up SDL2
-```
-add this line under the `[binaries]` section of the cross file:
+Add this line under the `[binaries]` section of the cross file:
 ```ini
 sdl2-config = 'x86_64-w64-mingw32-sdl2-config'
 ```
