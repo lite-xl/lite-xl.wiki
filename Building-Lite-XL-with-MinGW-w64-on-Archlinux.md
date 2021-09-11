@@ -12,18 +12,17 @@ pacman -S mingw-w64-gcc
 yay -S mingw-w64-{meson,pcre2,sdl2,freetype2-bootstrap}
 ```
 
-## Meson build config
-
-Replace [line 13 of `meson.build`](https://github.com/lite-xl/lite-xl/blob/88704c6ecbdf5b5b4c1e3e727457ecfc5594c8c8/meson.build#L13) with:
-```diff
--sdl_dep = dependency('sdl2', method: 'config-tool')
-+sdl_dep = dependency('sdl2', method: 'pkg-config')
-```
-
 ## Generating cross file 
 
 ```sh
 meson-cross-file-generator --arch x86_64-w64-mingw32 --output-file x86_64-win.ini --need-exe-wrapper
+```
+
+## Editing cross file to pick up SDL2
+```
+add this line under the `[binaries]` section of the cross file:
+```ini
+sdl2-config = 'x86_64-w64-mingw32-sdl2-config'
 ```
 
 ## Build
